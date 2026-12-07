@@ -1,6 +1,6 @@
 cask "zapret" do
-  version "1.0.2"
-  sha256 "633f821407b4700549459af638756d32fff175767fd50a444a0291f0cafc3ff3"
+  version "1.0.3"
+  sha256 "5ec27ead877b6f0daa5eaef31629b01772856e86bea9c97aecb59857c6595657"
 
   url "https://github.com/slow-ball/zapret-macos/releases/download/v#{version}/zapret.dmg"
   name "zapret"
